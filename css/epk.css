@@ -1,0 +1,293 @@
+/* Página /epk — kit de prensa. Usa css/paleta.css y css/subpagina.css */
+
+/* ---------- Portada ---------- */
+.epk-hero{
+    position: relative;
+    min-height: 88vh;
+    display: flex;
+    align-items: flex-end;
+    padding: 120px 8% 70px;
+    background: url('../img/epk/epk-hero.jpg') center 30%/cover;
+}
+.epk-hero::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, var(--mr-fondo) 5%, rgba(8, 38, 16, 0.55) 60%, rgba(0, 0, 0, 0.4));
+}
+.epk-hero-contenido{ position: relative; }
+.epk-sobretitulo{
+    color: var(--mr-acento-claro);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+.epk-hero h1{
+    font-family: 'Six Caps', sans-serif;
+    font-weight: normal;
+    font-size: clamp(5rem, 16vw, 11rem);
+    line-height: 0.95;
+    letter-spacing: 3px;
+}
+.epk-lema{ font-size: 1.05rem; opacity: 0.9; }
+.epk-hero-botones{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 26px;
+}
+.epk-btn{
+    display: inline-block;
+    padding: 13px 26px;
+    border: 2px solid var(--mr-acento);
+    border-radius: 50px;
+    text-decoration: none;
+    font-family: 'Black Ops One', cursive;
+    transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+.epk-btn:hover{ background: var(--mr-acento); color: #000; transform: translateY(-2px); }
+.epk-btn-principal{ background: var(--mr-acento); color: #000; }
+.epk-btn-principal:hover{ background: var(--mr-acento-claro); border-color: var(--mr-acento-claro); }
+
+/* ---------- Secciones propias del EPK ---------- */
+.epk-intro{ max-width: 680px; margin-bottom: 24px; opacity: 0.85; }
+
+/* Bio */
+.epk-bio{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+.epk-bio p + p{ margin-top: 14px; }
+.epk-datos{
+    padding: 24px;
+    background: rgba(28, 49, 35, 0.45);
+    border: 1px solid rgba(53, 185, 69, 0.3);
+    border-radius: 14px;
+}
+.epk-datos div{
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(230, 225, 211, 0.1);
+}
+.epk-datos div:last-child{ border-bottom: none; }
+.epk-datos dt{ opacity: 0.65; font-size: 0.9rem; }
+.epk-datos dd{ text-align: right; font-weight: bold; }
+
+/* Integrantes */
+.epk-integrantes{
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+}
+.epk-integrantes li{
+    padding: 20px;
+    background: rgba(15, 26, 18, 0.8);
+    border-left: 3px solid var(--mr-acento);
+    border-radius: 0 12px 12px 0;
+}
+.epk-integrantes strong{ display: block; font-size: 1.05rem; }
+.epk-integrantes span{
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--mr-acento-claro);
+}
+
+/* Música */
+.epk-musica{
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 40px;
+}
+.epk-disco img{
+    border-radius: 12px;
+    box-shadow: 0 0 40px rgba(53, 185, 69, 0.35);
+    margin-bottom: 16px;
+}
+.epk-etiqueta{
+    color: var(--mr-acento-claro);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}
+.epk-disco h3{
+    font-family: 'Six Caps', sans-serif;
+    font-weight: normal;
+    font-size: 3.2rem;
+    line-height: 1;
+}
+.epk-spotify{ border-radius: 12px; }
+.epk-discografia{
+    list-style: none;
+    margin-top: 20px;
+}
+.epk-discografia li{
+    display: grid;
+    grid-template-columns: 80px 1fr auto;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(230, 225, 211, 0.1);
+}
+.epk-discografia span{ color: var(--mr-acento-claro); font-weight: bold; }
+.epk-discografia em{ font-style: normal; opacity: 0.65; font-size: 0.85rem; }
+
+.epk-video{
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+.epk-video iframe{ width: 100%; height: 100%; }
+
+/* En vivo */
+.epk-envivo{
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+.epk-shows{ list-style: none; }
+.epk-shows li{
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    column-gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(230, 225, 211, 0.1);
+}
+.epk-shows time{
+    grid-row: span 2;
+    font-family: 'Black Ops One', cursive;
+    color: var(--mr-acento-claro);
+    font-size: 0.9rem;
+}
+.epk-shows span{ font-size: 0.85rem; opacity: 0.7; }
+
+.epk-ficha{
+    padding: 26px;
+    background: rgba(28, 49, 35, 0.45);
+    border: 1px solid rgba(53, 185, 69, 0.3);
+    border-radius: 14px;
+}
+.epk-ficha h3{ font-family: 'Black Ops One', cursive; font-weight: normal; margin-bottom: 10px; }
+.epk-setlist{ padding-left: 22px; margin-bottom: 20px; }
+.epk-setlist li::marker{ color: var(--mr-acento); font-weight: bold; }
+.epk-setlist em{ font-size: 0.8rem; opacity: 0.65; }
+.epk-tecnica dt{
+    margin-top: 12px;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--mr-acento-claro);
+}
+.epk-tecnica dd{ font-size: 0.9rem; }
+
+/* Prensa */
+.epk-galeria{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+}
+.epk-galeria a{
+    position: relative;
+    display: block;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.epk-galeria img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+.epk-galeria a::after{
+    content: "Descargar ↓";
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 10px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+    font-size: 0.85rem;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.epk-galeria a:hover img{ transform: scale(1.06); filter: brightness(0.8); }
+.epk-galeria a:hover::after{ opacity: 1; }
+
+.epk-descargas{
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 12px;
+    margin-top: 24px;
+}
+.epk-descargas a{
+    display: flex;
+    flex-direction: column;
+    padding: 16px 18px;
+    background: rgba(15, 26, 18, 0.8);
+    border: 1px solid rgba(53, 185, 69, 0.3);
+    border-radius: 12px;
+    text-decoration: none;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.epk-descargas a::before{ content: "↓"; color: var(--mr-acento); font-weight: bold; }
+.epk-descargas a:hover{ border-color: var(--mr-acento); transform: translateY(-2px); }
+.epk-descargas span{ font-size: 0.8rem; opacity: 0.65; }
+
+/* Booking */
+.epk-contactos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+}
+.epk-contacto{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 24px;
+    background: linear-gradient(135deg, rgba(28, 49, 35, 0.7), rgba(7, 8, 6, 0.9));
+    border: 1px solid rgba(53, 185, 69, 0.35);
+    border-radius: 14px;
+}
+.epk-contacto strong{ font-family: 'Black Ops One', cursive; font-weight: normal; font-size: 1.2rem; }
+.epk-contacto span{
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--mr-acento-claro);
+    margin-bottom: 8px;
+}
+.epk-contacto a{ text-decoration: none; word-break: break-all; }
+.epk-contacto a:hover{ color: var(--mr-acento-claro); }
+
+.epk-redes{
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+    margin-top: 40px;
+}
+.epk-redes img{ width: 30px; height: 30px; filter: brightness(0) invert(1); transition: transform 0.2s ease; }
+.epk-redes a:hover img{ transform: scale(1.2); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 860px){
+    .epk-bio,
+    .epk-musica,
+    .epk-envivo{ grid-template-columns: 1fr; gap: 30px; }
+    .epk-disco{ max-width: 420px; }
+}
+@media (max-width: 600px){
+    .epk-hero{ padding: 110px 16px 50px; min-height: 80vh; }
+    .epk-shows li{ grid-template-columns: 1fr; }
+    .epk-shows time{ grid-row: auto; }
+    .epk-discografia li{ grid-template-columns: 64px 1fr; }
+    .epk-discografia em{ grid-column: 2; }
+    .epk-galeria{ grid-template-columns: repeat(2, 1fr); gap: 8px; }
+}

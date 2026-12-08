@@ -1,7 +1,4 @@
-/* =========================================================
-   CARRUSEL - MOMENTOS DE LUCIDEZ
-   Mala Resaca Official Website
-   ========================================================= */
+/* le hice modificaciones al codigo inicial generada con ia, ajuste como me gusto mas visualmente el carusel, ademas de agregar imagenes.  */
 
 document.addEventListener('DOMContentLoaded', () => {
 

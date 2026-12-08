@@ -1,7 +1,5 @@
-/* =========================================================
-   FORMULARIO DE CONTACTO - EmailJS
-   Mala Resaca Official Website
-   ========================================================= */
+/*este formulario me dio dolores de cabeza, lo genere con claude, pero configurarlo con mailjs para generar que llege el correo directo a nuestro
+gmail y genere una respuesta automatica me costo en un principio, pero despues de varios cambios lo consegui. */
 
 emailjs.init('ciqX1aKkWnemTyg6w');
 
