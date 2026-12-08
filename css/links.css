@@ -1,0 +1,198 @@
+/* Página /links — para la bio de Instagram. Usa css/paleta.css */
+
+*{ margin: 0; padding: 0; box-sizing: border-box; }
+
+body{
+    min-height: 100vh;
+    font-family: 'Noto Sans JP', Arial, sans-serif;
+    color: var(--mr-texto);
+    background: var(--mr-fondo);
+}
+/* fondo: portada desenfocada */
+body::before{
+    content: "";
+    position: fixed;
+    inset: -40px;
+    z-index: -1;
+    background: url('../img/portada-vendiendo-humo.jpg') center/cover;
+    filter: blur(30px) brightness(0.35) saturate(1.2);
+}
+
+.links{
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 40px 16px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* ---------- Cabecera ---------- */
+.links-cabecera{ text-align: center; }
+.links-logo{
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    box-shadow: 0 0 30px rgba(53, 185, 69, 0.45);
+}
+.links-cabecera h1{
+    font-family: 'Six Caps', sans-serif;
+    font-weight: normal;
+    font-size: 4.2rem;
+    letter-spacing: 3px;
+    line-height: 1;
+    margin-top: 10px;
+}
+.links-cabecera p{
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* ---------- Disco destacado ---------- */
+.links-disco{
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    padding: 14px;
+    background: rgba(15, 26, 18, 0.8);
+    border: 1px solid rgba(53, 185, 69, 0.45);
+    border-radius: 16px;
+}
+.links-disco-portada{
+    width: 112px;
+    height: 112px;
+    border-radius: 10px;
+    flex-shrink: 0;
+    box-shadow: 0 0 20px rgba(53, 185, 69, 0.4);
+}
+.links-disco-info{ flex: 1; min-width: 0; }
+.links-disco-etiqueta{
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--mr-acento-claro);
+}
+.links-disco-info strong{
+    display: block;
+    font-family: 'Black Ops One', cursive;
+    font-weight: normal;
+    font-size: 1.15rem;
+}
+.links-disco-info p{ font-size: 0.8rem; opacity: 0.85; }
+
+.countdown-reloj{
+    display: flex;
+    gap: 10px;
+    margin: 6px 0 8px;
+}
+.countdown-reloj div{ display: flex; flex-direction: column; text-align: center; }
+.countdown-reloj span{
+    font-family: 'Six Caps', sans-serif;
+    font-size: 2.2rem;
+    line-height: 1;
+    color: var(--mr-acento-claro);
+    text-shadow: 0 0 10px rgba(53, 185, 69, 0.6);
+}
+.countdown-reloj small{ font-size: 0.6rem; text-transform: uppercase; opacity: 0.7; }
+.links-disco.lanzado .countdown-reloj{ display: none; }
+
+.links-disco-btn{
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: var(--mr-acento-claro);
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+}
+
+/* ---------- Botones ---------- */
+.links-lista{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.link-btn{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 58px;
+    padding: 10px 56px;
+    background: rgba(28, 49, 35, 0.75);
+    border: 1px solid rgba(230, 225, 211, 0.15);
+    border-radius: 14px;
+    color: var(--mr-texto);
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    /* entrada escalonada */
+    opacity: 0;
+    animation: entrar 0.5s ease forwards;
+}
+.link-btn small{
+    font-weight: normal;
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+.link-btn img{
+    position: absolute;
+    left: 12px;
+    width: 30px;
+    height: 30px;
+}
+.link-btn .link-mini{
+    width: 40px;
+    height: 40px;
+    left: 9px;
+    border-radius: 8px;
+}
+.link-btn:hover{
+    transform: translateY(-2px) scale(1.02);
+    border-color: var(--mr-acento);
+    background: rgba(31, 90, 44, 0.85);
+}
+
+.link-principal{
+    background: var(--mr-acento);
+    color: #000;
+    font-family: 'Black Ops One', cursive;
+    font-weight: normal;
+    font-size: 1.1rem;
+    border: none;
+    box-shadow: 0 0 25px rgba(53, 185, 69, 0.5);
+}
+.link-principal:hover{ background: var(--mr-acento-claro); }
+
+.link-btn:nth-child(1){ animation-delay: 0.05s; }
+.link-btn:nth-child(2){ animation-delay: 0.12s; }
+.link-btn:nth-child(3){ animation-delay: 0.19s; }
+.link-btn:nth-child(4){ animation-delay: 0.26s; }
+.link-btn:nth-child(5){ animation-delay: 0.33s; }
+.link-btn:nth-child(6){ animation-delay: 0.40s; }
+
+@keyframes entrar{
+    /* se usa "translate" (no "transform") para no bloquear el efecto hover */
+    from{ opacity: 0; translate: 0 14px; }
+    to  { opacity: 1; translate: 0 0; }
+}
+
+/* ---------- Redes ---------- */
+.links-redes{
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding-top: 6px;
+}
+.links-redes img{
+    width: 28px;
+    height: 28px;
+    filter: brightness(0) invert(1);
+    transition: transform 0.2s ease;
+}
+.links-redes a:hover img{ transform: scale(1.2); }
+
+@media (prefers-reduced-motion: reduce){
+    .link-btn{ animation: none; opacity: 1; }
+}

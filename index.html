@@ -4,7 +4,20 @@
   
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mala Resaca Official Website</title>
+  <title>Mala Resaca | Hard Rock desde Santiago, Chile</title>
+  <meta name="description" content="Mala Resaca, banda chilena de hard rock. Escucha nuestra música en Spotify y prepárate para Vendiendo Humo.">
+
+  <!-- Vista previa al compartir (WhatsApp, Instagram, Facebook, X). Si cambia el dominio, actualizar og:image y og:url -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mala Resaca | Hard Rock desde Santiago, Chile">
+  <meta property="og:description" content="Escucha Mala Resaca en Spotify. Vendiendo Humo, pronto.">
+  <meta property="og:image" content="https://mala-resaca-official-page.vercel.app/img/og-imagen.jpg">
+  <meta property="og:url" content="https://mala-resaca-official-page.vercel.app/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_CL">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#000000">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,25 +25,31 @@
   <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/paleta.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/firma.css">
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 <body>
 
 <header>
   <nav>
-  <div class="logo"><img src="logocompleto_SNFONDO.png" alt="logomr"></div>
+  <a href="#inicio" class="logo" aria-label="Volver al inicio"><img src="img/logocompleto_SNFONDO.png" alt="Logo Mala Resaca"></a>
     <ul>
       <li><a href="#inicio" class="btn-inicio">Inicio</a></li>
-      <li><a href="#nosotros">LaResaca</a></li>
-          <li><a href="#lanzamientos">Lanzamientos</a></li>
-      <li><a href="#eventos">Recuerdos</a></li>
+      <li><a href="#lanzamientos">Lanzamientos</a></li>
+      <li><a href="#recuerdos">Recuerdos</a></li>
       <li><a href="#contacto">Contacto</a></li>
+      <li><a href="la-resaca/index.html">LaResaca</a></li>
+      <li><a href="epk/index.html">Prensa</a></li>
     </ul>
   </nav>
 </header>
 
 <section class="hero" id="inicio">
+  <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg" aria-hidden="true">
+    <source src="img/hero.mp4" type="video/mp4">
+  </video>
 
  
 
@@ -43,73 +62,42 @@
     </p>
 
     
-<div class="plataformas">
-  <a href="https://open.spotify.com/intl-es/artist/1lhpvw6rbHiGPZfRLu53o4?si=jzGmQVMYSamZAunSGqORXA" target="_blank" title="Spotify">
-    <img src="https://cdn.simpleicons.org/spotify" alt="Spotify">
-  </a>
-  <a href="https://music.apple.com/artist/1lhpvw6rbHiGPZfRLu53o4" target="_blank" title="Apple Music">
-    <img src="https://cdn.simpleicons.org/applemusic" alt="Apple Music">
-  </a>
-  <a href="https://music.youtube.com/watch?v=AeQeiyI-JlQ&si=QugMXKefvjiCpk-u" target="_blank" title="YouTube Music">
-    <img src="https://cdn.simpleicons.org/youtubemusic" alt="YouTube Music">
-  </a>
-  <a href="https://www.deezer.com/artist/1lhpvw6rbHiGPZfRLu53o4" target="_blank" title="Deezer">
-    <img src="https://cdn.simpleicons.org/deezer" alt="Deezer">
-  </a>
-  <a href="https://music.amazon.com/artists/1lhpvw6rbHiGPZfRLu53o4" target="_blank" title="Amazon Music">
-    <img src="https://api.iconify.design/simple-icons:amazonmusic.svg" alt="Amazon Music">
-  </a>
-  <a href="https://tidal.com/artist/1lhpvw6rbHiGPZfRLu53o4" target="_blank" title="Tidal">
-    <img src="https://cdn.simpleicons.org/tidal" alt="Tidal">
-  </a>
-</div>
-    <a href="#lanzamientos" class="btn">Pre-Release</a>
+<!-- Countdown al próximo single: se configura en js/countdown.js (oculto hasta poner fecha) -->
+    <div class="countdown" id="countdown" hidden>
+      <p class="countdown-etiqueta"><span data-cd="etiqueta">Nuevo single</span>: <strong data-cd="nombre"></strong></p>
+      <div class="countdown-reloj">
+        <div><span data-cd="dias">0</span><small>días</small></div>
+        <div><span data-cd="horas">00</span><small>hrs</small></div>
+        <div><span data-cd="min">00</span><small>min</small></div>
+        <div><span data-cd="seg">00</span><small>seg</small></div>
+      </div>
+      <a href="#" class="btn-presave" data-cd="btn" target="_blank" rel="noopener">Pre-guardar en Spotify</a>
+    </div>
+
+    <!-- CTA principal: un solo botón grande hacia Spotify -->
+    <a href="https://open.spotify.com/intl-es/artist/1lhpvw6rbHiGPZfRLu53o4" class="btn-spotify" target="_blank" rel="noopener">
+      <img src="https://cdn.simpleicons.org/spotify/1DB954" alt="" aria-hidden="true">
+      Escuchar en Spotify
+    </a>
+
+    <!-- Plataformas secundarias -->
+    <div class="plataformas">
+      <a href="https://music.youtube.com/watch?v=AeQeiyI-JlQ&si=QugMXKefvjiCpk-u" target="_blank" rel="noopener" title="YouTube Music">
+        <img src="https://cdn.simpleicons.org/youtubemusic" alt="YouTube Music">
+      </a>
+      <a href="https://www.instagram.com/mala_resaca/" target="_blank" rel="noopener" title="Instagram">
+        <img src="https://cdn.simpleicons.org/instagram" alt="Instagram">
+      </a>
+      <!-- PENDIENTE: estos links usaban el ID de Spotify y no funcionan en estas plataformas.
+           Reemplazar por los links reales del perfil y descomentar.
+      <a href="https://music.apple.com/artist/..." target="_blank" title="Apple Music"><img src="https://cdn.simpleicons.org/applemusic" alt="Apple Music"></a>
+      <a href="https://www.deezer.com/artist/..." target="_blank" title="Deezer"><img src="https://cdn.simpleicons.org/deezer" alt="Deezer"></a>
+      <a href="https://music.amazon.com/artists/..." target="_blank" title="Amazon Music"><img src="https://cdn.simpleicons.org/amazonmusic" alt="Amazon Music"></a>
+      <a href="https://tidal.com/artist/..." target="_blank" title="Tidal"><img src="https://cdn.simpleicons.org/tidal" alt="Tidal"></a>
+      -->
+    </div>
   </div>
   
-</section>
-
-<section id="nosotros">
-  <div class="section-title">
-    <h2>¿Que es Mala Resaca?</h2>
-    <p>Especialistas en desmadre y RockandRoll.</p>
-  </div>
-
-  <div class="about">
-    <div>
-      <img src="recuerdo.jpg" alt="inicio">
-      <h5>Boris y Jose</h5>
-    </div>
-
-    <div>
-      <h3>Mala resaca es una banda chilena de hard rock/metal</h3>
-
-      <p>
-       fundada por boris ugarte y jose campos, tras la disolución de otro proyecto.
-      </p>
-    </div>
-    <div>
-            <p>
-        La banda vio sus inicios aproximadamente el <b>año 2016</b>, con un gran numero de músicos a través de su historia, aportando diferentes estilos que enriquecieron la sinergia musical de la banda.
-            </p>
-            <p><b>Con una actitud ruda y fiestera</b>, dominaron los escenarios desde <b>Puente Alto, Santiago, Chile.</b> Hasta repetidas convocatorias fuera de la capital.
-</p>
-    </div>
-     <div>
-      <img src="historia.jpg" alt="historia">
-      <h5>Patito, Maxi, Boris, Nacho, Jose</h5>
-    </div>
-  </div>
-
-   <div class="ending">
-      <h3>
-        El año 2025 la formación tuvo su mas reciente cambio</h3>
-      <p>
-        Sebastián Ugarte abandono el proyecto, reorganizando la formación con <b>Daniel "una moneda" Campos</b> en la Guitarra. la incorporación de <b>Rod Death</b> en el bajo y <b>Eduardo "lalo" Contreras</b> en el Saxofon, Continuando con <b>Mauricio Navarrete</b> en la Batería, <b>Jose Snow</b> en Guitarra y Voces. Liderados por <b>Boris Ugarte</b> en la Voz Principal.
-        Con su primer Disco en la ultima etapa de Producción,<b>Se preparan para difundir la palabra de la resaca por el mundo.</b>
-      </p>
-    </div>
-    <img src="BANDA.jpeg" alt="BANDAFOTO" class="BANDA">
-    <h5>Lalo, Dani, Boris, Jose, Rod, Mauro</h5>
 </section>
 
 <section class="lanzamientos" id="lanzamientos">
@@ -118,21 +106,48 @@
   <div class="section-title">
     <h2>Lanzamientos</h2>
     <p>y novedades sobre LaResaka.</p>
-    <iframe 
-  src="https://open.spotify.com/embed/track/1LRwcdCk4GwjVTiIwRQeNQ" 
-  width="300" 
-  height="80" 
-  frameborder="0" 
-  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-  loading="lazy">
-</iframe>
+
+  </div>
+
+  <!-- Disco destacado + countdown a año nuevo (js/disco-countdown.js) -->
+  <div class="disco-destacado" id="discoDestacado">
+    <img src="img/portada-vendiendo-humo.jpg" alt="Portada del disco Vendiendo Humo de Mala Resaca" class="disco-portada">
+    <div class="disco-info">
+      <p class="disco-etiqueta">Próximo disco</p>
+      <h3>Vendiendo Humo</h3>
+      <p data-cd="texto">El 1 de enero anunciamos las fechas. Faltan:</p>
+      <div class="countdown-reloj">
+        <div><span data-cd="dias">0</span><small>días</small></div>
+        <div><span data-cd="horas">00</span><small>hrs</small></div>
+        <div><span data-cd="min">00</span><small>min</small></div>
+        <div><span data-cd="seg">00</span><small>seg</small></div>
+      </div>
+      <a href="https://www.instagram.com/mala_resaca/" class="disco-btn" data-cd="btn" target="_blank" rel="noopener">
+        <img src="https://cdn.simpleicons.org/instagram" alt="" aria-hidden="true">
+        <span data-cd="btn-texto">Síguenos para enterarte primero</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Reproductor del perfil completo: cada play suma al perfil de la banda -->
+  <div class="spotify-artista">
+    <iframe
+      src="https://open.spotify.com/embed/artist/1lhpvw6rbHiGPZfRLu53o4?utm_source=generator&theme=0"
+      width="100%" height="352" frameborder="0" loading="lazy"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      title="Mala Resaca en Spotify"></iframe>
+    <a href="https://open.spotify.com/intl-es/artist/1lhpvw6rbHiGPZfRLu53o4" class="btn-spotify" target="_blank" rel="noopener">
+      <img src="https://cdn.simpleicons.org/spotify/1DB954" alt="" aria-hidden="true">
+      Seguir en Spotify
+    </a>
+    <p class="spotify-nota">Síguenos para que nuestros lanzamientos lleguen directo a tu Release Radar.</p>
   </div>
 
   <div class="lanzamientos-grid">
 
     <div class="lanzamientos-card">
    <a href="https://open.spotify.com/intl-es/track/1LRwcdCk4GwjVTiIwRQeNQ?si=3842754153cc4fe5" target="_blank" title="Bomba en Spotify">
-  <img src="singlebomba.png" alt="Bomba">
+  <img src="img/singlebomba.png" alt="Bomba">
 </a>
 <h3>Bomba de Tiempo</h3>
       <ul>
@@ -144,7 +159,7 @@
 
     <div class="lanzamientos-card">
     <a href="https://open.spotify.com/intl-es/album/7CGzIN9qeJBvLpNjvVYXBD?si=S9jJr8r5QMKjU_6K1MIn7w" target="_blank" title="Resaca en Spotify">
-  <img src="demoresaca.png" alt="Resaca"> </a>
+  <img src="img/demoresaca.png" alt="Resaca"> </a>
       <h3>Demo Resaca</h3>
       <p>Mala Resaca</p>
       <ul>
@@ -155,7 +170,7 @@
 
     <div class="lanzamientos-card">
       <a href="https://www.youtube.com/watch?v=rZ2yYk0gYhw&list=RDrZ2yYk0gYhw" target="_blank" title="Infierno en la Ciudad en Youtube">
-  <img src="infierno.jpg" alt="Infierno en la Ciudad"> </a>
+  <img src="img/infierno.jpg" alt="Infierno en la Ciudad"> </a>
       <h3>Infierno en la Ciudad</h3>
       <p>Video en Vivo</p>
       <ul>
@@ -169,7 +184,22 @@
 </section>
 
 
-<section class="momentos" id="eventos">
+<!-- Adelanto de la historia: el contenido completo está en la-resaca/index.html -->
+<section class="adelanto-resaca" id="nosotros">
+  <figure class="adelanto-foto" data-reveal>
+    <img src="img/BANDA.jpg" alt="Mala Resaca, Sfumato y THCMAN en 2026">
+    <figcaption>Mala Resaca, Sfumato y THCMAN 2026</figcaption>
+  </figure>
+  <div class="adelanto-texto" data-reveal>
+    <h2>¿Qué es Mala Resaca?</h2>
+    <p class="adelanto-lema">Especialistas en desmadre y Rock and Roll.</p>
+    <p>Banda chilena de hard rock nacida en 2016 en Puente Alto. Hoy son seis y preparan su primer disco, <b>Vendiendo Humo</b>.</p>
+    <a href="la-resaca/index.html" class="adelanto-btn">Conoce la historia →</a>
+  </div>
+</section>
+
+
+<section class="momentos" id="recuerdos">
  
   <div class="section-title">
     <h2>Momentos de Lucidez</h2>
@@ -183,73 +213,74 @@
       <div class="carrusel-track" id="carruselTrack">
  
         <div class="carrusel-slide">
-          <img src="Flayer01.jpg" alt="Evento Bar Clavero46" class="slide-img" data-img="Flayer01.jpg">
+          <img src="img/Flayer01.jpg" alt="Evento Bar Clavero46" class="slide-img" data-img="img/Flayer01.jpg">
         </div>
  
                  <div class="carrusel-slide">
-          <img src="IMG-015.JPG" alt="BORIS4" class="slide-img" data-img="IMG-015.JPG">
+          <img src="img/IMG-015.JPG" alt="BORIS4" class="slide-img" data-img="img/IMG-015.JPG">
         </div>
          <div class="carrusel-slide">
-          <img src="IMG-001.jpg" alt="DANI1" class="slide-img" data-img="IMG-001.jpg">
+          <img src="img/IMG-001.jpg" alt="DANI1" class="slide-img" data-img="img/IMG-001.jpg">
         </div>
 
         <div class="carrusel-slide">
-          <img src="IMG-002.JPG" alt="JOSE1" class="slide-img" data-img="IMG-002.JPG">
+          <img src="img/IMG-002.JPG" alt="JOSE1" class="slide-img" data-img="img/IMG-002.JPG">
         </div>
 
         <div class="carrusel-slide">
-          <img src="IMG-003.JPG" alt="MAURO1" class="slide-img" data-img="IMG-003.JPG">
+          <img src="img/IMG-003.JPG" alt="MAURO1" class="slide-img" data-img="img/IMG-003.JPG">
         </div>
 
         <div class="carrusel-slide">
-          <img src="IMG-007.JPG" alt="ROD1" class="slide-img" data-img="IMG-007.JPG">
+          <img src="img/IMG-007.JPG" alt="ROD1" class="slide-img" data-img="img/IMG-007.JPG">
         </div>
 
         <div class="carrusel-slide">
-          <img src="IMG-009.JPG" alt="LALO1" class="slide-img" data-img="IMG-009.JPG">
+          <img src="img/IMG-009.JPG" alt="LALO1" class="slide-img" data-img="img/IMG-009.JPG">
         </div>
         
         <div class="carrusel-slide">
-          <img src="IMG-004.JPG" alt="BORIS1" class="slide-img" data-img="IMG-004.JPG">
+          <img src="img/IMG-004.JPG" alt="BORIS1" class="slide-img" data-img="img/IMG-004.JPG">
         </div>
 
          <div class="carrusel-slide">
-          <img src="Flayer02.jpg" alt="Evento The Mirador" class="slide-img" data-img="Flayer02.jpg">
+          <img src="img/Flayer02.jpg" alt="Evento The Mirador" class="slide-img" data-img="img/Flayer02.jpg">
         </div>
 
         <div class="carrusel-slide">
-          <img src="IMG-005.jpg" alt="MAURO2" class="slide-img" data-img="IMG-005.jpg">
+          <img src="img/IMG-005.jpg" alt="MAURO2" class="slide-img" data-img="img/IMG-005.jpg">
         </div>
         
         <div class="carrusel-slide">
-          <img src="IMG-006.jpg" alt="DANI2" class="slide-img" data-img="IMG-006.jpg">
+          <img src="img/IMG-006.jpg" alt="DANI2" class="slide-img" data-img="img/IMG-006.jpg">
         </div>
     
         <div class="carrusel-slide">
-          <img src="IMG-008.JPG" alt="ROD2" class="slide-img" data-img="IMG-008.JPG">
+          <img src="img/IMG-008.JPG" alt="ROD2" class="slide-img" data-img="img/IMG-008.JPG">
         </div>
                 
         <div class="carrusel-slide">
-          <img src="IMG-010.JPG" alt="JOSE2" class="slide-img" data-img="IMG-010.JPG">
+          <img src="img/IMG-010.JPG" alt="JOSE2" class="slide-img" data-img="img/IMG-010.JPG">
         </div>
         
         <div class="carrusel-slide">
-          <img src="IMG-011.JPG" alt="MAURO3" class="slide-img" data-img="IMG-011.JPG">
+          <img src="img/IMG-011.JPG" alt="MAURO3" class="slide-img" data-img="img/IMG-011.JPG">
         </div>
 
         <div class="carrusel-slide">
-          <img src="IMG-014.JPG" alt="BORIS2" class="slide-img" data-img="IMG-014.JPG">
+          <img src="img/IMG-014.JPG" alt="BORIS2" class="slide-img" data-img="img/IMG-014.JPG">
         </div>
         
         <div class="carrusel-slide">
-          <img src="Flayer03.jpg" alt="Evento Bar Clavero46" class="slide-img" data-img="Flayer03.jpg">
+          <img src="img/Flayer03.jpg" alt="Evento Bar Clavero46" class="slide-img" data-img="img/Flayer03.jpg">
         </div> 
 
         <div class="carrusel-slide">
-          <img src="BANDA.jpeg" alt="BANDA1" class="slide-img" data-img="BANDA.jpeg">
+          <img src="img/BANDA.jpg" alt="BANDA1" class="slide-img" data-img="img/BANDA.jpg">
         </div>
 
-                       
+       
+                
         <!-- aqui agrego más slides aquí con la misma estructura para agrandar el carrusel -->
  
       </div>
@@ -271,7 +302,7 @@
 </section>
 
 
-<!-- 
+<!-- comente toda esta seccion de la primera evaluacion para cambiar el contenido de la pagina, dejo el codigo por si lo utilizo mas adelante.
 
 <section class="eventos" id="eventos">
 
@@ -352,9 +383,11 @@
     <a href="https://www.instagram.com/mala_resaca/" target="_blank" title="Instagram">
       <img src="https://cdn.simpleicons.org/instagram" alt="Instagram">
     </a>
+    <!-- PENDIENTE: link real de X
     <a href="TU_LINK_X" target="_blank" title="X">
       <img src="https://cdn.simpleicons.org/x" alt="X">
     </a>
+    -->
     <a href="https://www.youtube.com/@malaresaca4223" target="_blank" title="YouTube">
       <img src="https://cdn.simpleicons.org/youtube" alt="YouTube">
     </a>
@@ -363,11 +396,31 @@
     </a>
   </div>
 
+  <p class="footer-links"><a href="epk/index.html">Prensa y booking (EPK)</a> · <a href="links/index.html">Links</a> · <a href="descargas/MalaResaca_Dossier_2026.pdf" download>Dossier PDF</a></p>
   <p>© 2026 Mala Resaca Chile. Todos los derechos reservados. </p>
+  <p class="firma-autor">Diseño y desarrollo web: <a href="#" data-firma>Jose Snow</a></p>
 </footer>
 
-<script src="instagram-popup.js"></script>
-<script src="carrusel.js"></script>
-<script src="contacto.js"></script>
+<!-- Barra fija: aparece al salir del hero (js/barra-escuchar.js) -->
+<div class="barra-escuchar" id="barraEscuchar">
+  <img src="img/portada-mini.jpg" alt="Vendiendo Humo" class="barra-portada">
+  <div class="barra-texto">
+    <strong>Mala Resaca</strong>
+    <span>Escúchanos en Spotify</span>
+  </div>
+  <a href="https://open.spotify.com/intl-es/artist/1lhpvw6rbHiGPZfRLu53o4" class="barra-btn" target="_blank" rel="noopener">
+    <img src="https://cdn.simpleicons.org/spotify/1DB954" alt="" aria-hidden="true">
+    Escuchar
+  </a>
+</div>
+
+<script src="js/instagram-popup.js"></script>
+<script src="js/carrusel.js"></script>
+<script src="js/contacto.js"></script>
+<script src="js/countdown.js"></script>
+<script src="js/disco-countdown.js"></script>
+<script src="js/animaciones.js"></script>
+<script src="js/barra-escuchar.js"></script>
+<script src="js/firma.js"></script>
 </body>
 </html>

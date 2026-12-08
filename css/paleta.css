@@ -1,0 +1,13 @@
+/* =====================================================
+   PALETA "VENDIENDO HUMO" (verdes tomados de la portada)
+   Compartida por index, /links y /epk. La barra de navegación mantiene sus colores originales.
+   ===================================================== */
+:root{
+    --mr-acento: #35b945;        /* fuego verde */
+    --mr-acento-claro: #83ed7e;  /* brillo de las llamas */
+    --mr-boton: #1f5a2c;
+    --mr-oscuro: #1c3123;
+    --mr-profundo: #0f1a12;
+    --mr-fondo: #070806;
+    --mr-texto: #e6e1d3;         /* hueso, como el título del disco */
+}
