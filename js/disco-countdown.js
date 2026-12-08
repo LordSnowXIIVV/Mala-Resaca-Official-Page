@@ -5,7 +5,7 @@ const CONFIG_DISCO = {
   FECHA_ANUNCIO: '2027-01-01T00:00:00-03:00',  // medianoche en Chile
   TEXTO_DESPUES: '¡Ya están las fechas! Revísalas en nuestro Instagram.',
   BTN_DESPUES: 'Ver las fechas',
-  URL_DESPUES: 'https://www.instagram.com/mala_resaca/'  // cambiar si las fechas quedan en otra página
+  URL_DESPUES: 'https://www.instagram.com/malaresaca'  // cambiar si las fechas quedan en otra página
 };
 
 document.addEventListener('DOMContentLoaded', () => {

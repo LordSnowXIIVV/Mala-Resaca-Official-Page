@@ -4,6 +4,14 @@ Respaldos de cada etapa en `_respaldos/`.
 
 ---
 
+## 2026-12-08 — Nuevo Instagram de la banda
+
+- Todos los enlaces a Instagram cambiados de `instagram.com/mala_resaca/` a **`https://www.instagram.com/malaresaca`**
+  (9 enlaces: inicio, EPK, La Resaca, /links, `js/disco-countdown.js` y `js/instagram-popup.js`).
+- Pendiente: el dossier PDF todavía dice `@MALA_RESACA`.
+
+---
+
 ## 2026-12-08 — Publicación v2.0 en GitHub + Vercel
 
 Publicada en **https://malaresaca.vercel.app** (repo `LordSnowXIIVV/Mala-Resaca-Official-Page`, tag `v2.0.0`).

@@ -4,7 +4,7 @@ asi como el reproductor de spotify busca aumentar la interaccion del usuario  */
 document.addEventListener('DOMContentLoaded', () => {
  
   // ---------- CONFIGURACIÓN ----------
-  const INSTAGRAM_URL = 'https://www.instagram.com/mala_resaca/';
+  const INSTAGRAM_URL = 'https://www.instagram.com/malaresaca';
   const DELAY_MINIMO_MS = 8000;     // nunca antes de este tiempo en la página (ms)
   const SCROLL_TRIGGER = 0.5;       // o al recorrer el 50% de la página
   const HORAS_PARA_REPETIR = 24;    // horas antes de volver a mostrar el popup al mismo usuario
