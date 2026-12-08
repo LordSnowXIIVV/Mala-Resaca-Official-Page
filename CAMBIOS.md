@@ -6,6 +6,9 @@ Respaldos de cada etapa en `_respaldos/`.
 
 ## 2026-12-08 — Publicación v2.0 en GitHub + Vercel
 
+Publicada en **https://malaresaca.vercel.app** (repo `LordSnowXIIVV/Mala-Resaca-Official-Page`, tag `v2.0.0`).
+
+
 - **Corregidas 10 fotos del carrusel** que se habrían visto rotas en Vercel: el HTML decía `.jpg` y el archivo es `.JPG`
   (Windows no distingue mayúsculas; el servidor de Vercel sí).
 - Corregido `data-img="img/BANDA.jp  g"` → `img/BANDA.jpg` (el lightbox de esa foto no abría).
@@ -140,7 +143,7 @@ Objetivo: más dinamismo y llevar visitas a **Spotify** e **Instagram**.
 
 ### Necesitan datos
 - [ ] EPK: reemplazar fotos de archivo por la sesión nueva con la formación actual
-- [ ] Poner `mala-resaca-official-page.vercel.app/links/` en la bio de Instagram
+- [ ] Poner `malaresaca.vercel.app/links/` en la bio de Instagram
 - [ ] 1 de enero: si las fechas quedan en otra página (no Instagram), cambiar `URL_DESPUES` en `js/disco-countdown.js`
 - [ ] Countdown: nombre, fecha y link de pre-save del próximo single → `js/countdown.js`
 - [ ] Links reales de Apple Music, Deezer, Amazon Music, Tidal y X → descomentar en `index.html`

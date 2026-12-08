@@ -1,7 +1,7 @@
 # Mala Resaca — Sitio oficial
 
 Sitio web de **Mala Resaca**, banda chilena de hard rock de Santiago (desde 2016).
-🔗 **https://mala-resaca-official-page.vercel.app**
+🔗 **https://malaresaca.vercel.app**
 
 ## Páginas
 
