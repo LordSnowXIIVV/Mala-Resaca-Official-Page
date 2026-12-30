@@ -4,7 +4,7 @@ Página independiente, basada en la estructura del sitio de Mala Resaca. HTML, C
 
 ## Antes de publicar
 
-1. Completa la comuna en `js/config.js`. La franja amarilla lista lo que falta y desaparece sola.
+1. Los datos del estudio están en `js/config.js`. Si alguno queda vacío, una franja amarilla lo avisa.
 2. Cuando lleguen las fotos y la ficha técnica, reemplaza ahí las imágenes `img/referencia-*.svg` y el detalle de los equipos.
 3. Los colores están en `css/paleta.css`.
 4. Pasa esta carpeta a su propio repositorio y proyecto de Vercel. Si se une a `main` aquí, queda publicada dentro del sitio de la banda.
@@ -25,8 +25,8 @@ La página abre WhatsApp con el mensaje escrito y la persona lo envía. Las resp
 
 | Atajo | Mensaje |
 |---|---|
-| `/confirmar` | Tu hora está confirmada: [día], de [inicio] a [término], para [grabación/ensayo]. Estamos en Julio Covarrubias 10182, [comuna]. |
+| `/confirmar` | Tu hora está confirmada: [día], de [inicio] a [término], para [grabación/ensayo]. Estamos en Julio Covarrubias 10182, El Bosque. |
 | `/ocupado` | Ese horario ya está tomado. Tenemos disponible [opción 1] o [opción 2]. ¿Te acomoda alguno? |
 | `/valores` | Valores por hora: grabación $[valor], ensayo $[valor]. |
 | `/cotizar` | Para cotizar tu grabación necesitamos saber: cuántas canciones son, cuántos músicos y si tienes maqueta o referencias. |
-| `/visita` | Puedes venir a conocer el estudio el [día] a las [hora]. Estamos en Julio Covarrubias 10182, [comuna]. |
+| `/visita` | Puedes venir a conocer el estudio el [día] a las [hora]. Estamos en Julio Covarrubias 10182, El Bosque. |

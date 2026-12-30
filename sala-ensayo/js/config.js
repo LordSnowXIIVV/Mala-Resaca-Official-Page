@@ -11,7 +11,7 @@ const ESTUDIO = {
   WHATSAPP: '56952191104',
 
   DIRECCION: 'Julio Covarrubias 10182',
-  COMUNA: '',                 // el mapa se muestra al completarla
+  COMUNA: 'El Bosque',        // se usa también para ubicar el mapa
   REFERENCIA: '',             // opcional: metro cercano, estacionamiento, timbre...
   HORARIO: '10:00 a 00:00, según disponibilidad de agenda',
   HORA_APERTURA: '10:00',     // el formulario no acepta horas anteriores
