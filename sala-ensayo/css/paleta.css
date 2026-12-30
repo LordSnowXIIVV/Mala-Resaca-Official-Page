@@ -1,0 +1,18 @@
+/* Colores del estudio: gris azulado de consola, cinta de rotular y rojo de grabación.
+   Para cambiar la identidad basta con editar este archivo. */
+:root{
+    --consola: #2b3a44;        /* portada y zonas oscuras */
+    --consola-honda: #1e2a32;  /* menú y pie */
+    --panel: #e6eaeb;          /* fondo general */
+    --panel-claro: #f6f8f8;    /* superficies */
+    --linea: #b9c3c7;
+    --tinta: #1b262d;
+    --tinta-suave: #4b5b65;
+    --cinta: #f2ecd2;          /* cinta de papel */
+    --rec: #c5311b;            /* botones y grabación */
+    --rec-hondo: #9f2412;
+    --pista-1: #8fb8cc;
+    --pista-2: #dba648;
+    --pista-3: #9dbb98;
+    --pista-4: #f0735c;
+}

@@ -1,0 +1,31 @@
+# Página del estudio de grabación y sala de ensayo
+
+Página independiente, basada en la estructura del sitio de Mala Resaca. HTML, CSS y JavaScript puros, sin instalación.
+
+## Antes de publicar
+
+1. Completa `js/config.js`: nombre, WhatsApp, dirección, horario, equipos y fotos. La franja amarilla lista lo que falta y desaparece sola.
+2. Los colores están en `css/paleta.css`.
+3. Pasa esta carpeta a su propio repositorio y proyecto de Vercel. Si se une a `main` aquí, queda publicada dentro del sitio de la banda.
+
+## Cómo funciona WhatsApp
+
+La página abre WhatsApp con el mensaje escrito y la persona lo envía. Las respuestas automáticas se configuran en la app **WhatsApp Business**, en *Herramientas para la empresa*. La página no revisa disponibilidad: Mauricio confirma cada hora.
+
+### Mensaje de bienvenida
+
+> ¡Hola! Gracias por escribir al estudio. Si quieres agendar, cuéntanos si es para grabación o ensayo, qué día, a qué hora y por cuánto tiempo. Si ya nos enviaste esos datos desde la página, revisamos la disponibilidad y te confirmamos por aquí.
+
+### Mensaje de ausencia
+
+> ¡Hola! Ahora no podemos responder, posiblemente estamos en plena sesión. Déjanos tu consulta o el día y la hora que buscas, y te respondemos apenas terminemos.
+
+### Respuestas rápidas
+
+| Atajo | Mensaje |
+|---|---|
+| `/confirmar` | Tu hora está confirmada: [día], de [inicio] a [término], para [grabación/ensayo]. Estamos en [dirección]. |
+| `/ocupado` | Ese horario ya está tomado. Tenemos disponible [opción 1] o [opción 2]. ¿Te acomoda alguno? |
+| `/valores` | Valores por hora: grabación $[valor], ensayo $[valor]. |
+| `/cotizar` | Para cotizar tu grabación necesitamos saber: cuántas canciones son, cuántos músicos y si tienes maqueta o referencias. |
+| `/visita` | Puedes venir a conocer el estudio el [día] a las [hora]. Estamos en [dirección]. |
