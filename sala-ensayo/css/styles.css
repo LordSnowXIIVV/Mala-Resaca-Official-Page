@@ -218,7 +218,9 @@ h3{ font-size: 1.5rem; font-weight: 700; line-height: 1.2; }
     border-bottom: 1px solid var(--linea);
 }
 .equipos dt{ font-weight: 700; }
-.equipos dd{ color: var(--tinta-suave); }
+.galeria small{ display: block; font-size: 0.88rem; }
+.linea{ display: block; }
+.equipos dd{ white-space: pre-line; color: var(--tinta-suave); }
 .visor{ margin: auto; border: 0; background: none; max-width: min(1000px, 94vw); }
 .visor img{ max-height: 82vh; border-radius: 8px; }
 .visor button{ display: block; margin: 0 0 10px auto; }

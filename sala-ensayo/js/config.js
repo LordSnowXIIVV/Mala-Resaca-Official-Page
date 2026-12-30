@@ -5,34 +5,38 @@
    ===================================================== */
 
 const ESTUDIO = {
-  NOMBRE: '',                 // nombre de la sala o estudio
+  NOMBRE: 'Caverna Studio',   // nombre de la sala o estudio
 
   // Número de WhatsApp Business con código de país, solo dígitos. Ej: '56912345678'
-  WHATSAPP: '',
+  WHATSAPP: '56952191104',
 
-  DIRECCION: '',              // ej: 'Calle 123, Puente Alto, Santiago'
+  DIRECCION: 'Julio Covarrubias 10182',
+  COMUNA: '',                 // el mapa se muestra al completarla
   REFERENCIA: '',             // opcional: metro cercano, estacionamiento, timbre...
-  HORARIO: '',                // ej: 'Lunes a sábado, 10:00 a 22:00'
+  HORARIO: '10:00 a 00:00, según disponibilidad de agenda',
+  HORA_APERTURA: '10:00',     // el formulario no acepta horas anteriores
   INSTAGRAM: '',              // opcional: URL completa
 
   // Opciones del formulario. Para sumar otra (ej: 'Mezcla'), agrega una línea.
   SERVICIOS: ['Grabación', 'Ensayo'],
 
-  // Equipos de la sala. Ej: { grupo: 'Batería', detalle: 'marca, modelo y piezas' }
+  // Equipos de la sala (ficha técnica por completar con marcas y modelos)
   EQUIPOS: [
-    { grupo: 'Batería', detalle: '' },
-    { grupo: 'Amplificadores', detalle: '' },
-    { grupo: 'Micrófonos', detalle: '' },
-    { grupo: 'Interfaz y consola', detalle: '' },
-    { grupo: 'Monitoreo', detalle: '' }
+    { grupo: 'Batería', detalle: 'Shellpack. Consulta por WhatsApp si debes traer caja, platos o pedal.' },
+    { grupo: 'Bajo', detalle: 'Equipo Hartke tipo stack' },
+    { grupo: 'Guitarra', detalle: "Fender '65 Twin Reverb, combo a tubos de 85 W\nOrange Crush Pro 120 (CR120C), combo de 120 W" },
+    { grupo: 'Voces en ensayo', detalle: 'Consola de 7 a 8 canales y micrófonos para 3 o 4 voces' },
+    { grupo: 'Mesa digital', detalle: '32 canales y 16 buses' },
+    { grupo: 'Micrófonos de grabación', detalle: 'Para batería y amplificadores' }
   ],
 
-  // Fotos: guárdalas en img/ y escribe la ruta. Ej: archivo: 'img/sala.jpg'
+  // Fotos: guarda las reales en img/, cambia la ruta y borra "referencial: true".
+  // Mientras esté esa marca, la página avisa que es una imagen referencial.
   FOTOS: [
-    { archivo: '', texto: 'La sala completa' },
-    { archivo: '', texto: 'Puesto de grabación' },
-    { archivo: '', texto: 'Batería y amplificadores' },
-    { archivo: '', texto: 'Una sesión en curso' }
+    { archivo: 'img/referencia-sala.svg', texto: 'La sala', referencial: true },
+    { archivo: 'img/referencia-grabacion.svg', texto: 'Mesa digital de 32 canales', referencial: true },
+    { archivo: 'img/referencia-bateria.svg', texto: 'Batería con microfonía de grabación', referencial: true },
+    { archivo: 'img/referencia-amplificadores.svg', texto: 'Amplificadores de bajo y guitarra', referencial: true }
   ],
-  FOTO_MAURICIO: ''           // ej: 'img/mauricio.jpg'
+  FOTO_MAURICIO: ''           // ej: 'img/mauricio.jpg' (vacío: se muestra una ilustración)
 };

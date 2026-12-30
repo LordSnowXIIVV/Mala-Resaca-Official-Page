@@ -1,12 +1,13 @@
-# Página del estudio de grabación y sala de ensayo
+# Caverna Studio: estudio de grabación y sala de ensayo
 
 Página independiente, basada en la estructura del sitio de Mala Resaca. HTML, CSS y JavaScript puros, sin instalación.
 
 ## Antes de publicar
 
-1. Completa `js/config.js`: nombre, WhatsApp, dirección, horario, equipos y fotos. La franja amarilla lista lo que falta y desaparece sola.
-2. Los colores están en `css/paleta.css`.
-3. Pasa esta carpeta a su propio repositorio y proyecto de Vercel. Si se une a `main` aquí, queda publicada dentro del sitio de la banda.
+1. Completa la comuna en `js/config.js`. La franja amarilla lista lo que falta y desaparece sola.
+2. Cuando lleguen las fotos y la ficha técnica, reemplaza ahí las imágenes `img/referencia-*.svg` y el detalle de los equipos.
+3. Los colores están en `css/paleta.css`.
+4. Pasa esta carpeta a su propio repositorio y proyecto de Vercel. Si se une a `main` aquí, queda publicada dentro del sitio de la banda.
 
 ## Cómo funciona WhatsApp
 
@@ -14,7 +15,7 @@ La página abre WhatsApp con el mensaje escrito y la persona lo envía. Las resp
 
 ### Mensaje de bienvenida
 
-> ¡Hola! Gracias por escribir al estudio. Si quieres agendar, cuéntanos si es para grabación o ensayo, qué día, a qué hora y por cuánto tiempo. Si ya nos enviaste esos datos desde la página, revisamos la disponibilidad y te confirmamos por aquí.
+> ¡Hola! Gracias por escribir a Caverna Studio. Si quieres agendar, cuéntanos si es para grabación o ensayo, qué día, a qué hora y por cuánto tiempo. Si ya nos enviaste esos datos desde la página, revisamos la disponibilidad y te confirmamos por aquí.
 
 ### Mensaje de ausencia
 
@@ -24,8 +25,8 @@ La página abre WhatsApp con el mensaje escrito y la persona lo envía. Las resp
 
 | Atajo | Mensaje |
 |---|---|
-| `/confirmar` | Tu hora está confirmada: [día], de [inicio] a [término], para [grabación/ensayo]. Estamos en [dirección]. |
+| `/confirmar` | Tu hora está confirmada: [día], de [inicio] a [término], para [grabación/ensayo]. Estamos en Julio Covarrubias 10182, [comuna]. |
 | `/ocupado` | Ese horario ya está tomado. Tenemos disponible [opción 1] o [opción 2]. ¿Te acomoda alguno? |
 | `/valores` | Valores por hora: grabación $[valor], ensayo $[valor]. |
 | `/cotizar` | Para cotizar tu grabación necesitamos saber: cuántas canciones son, cuántos músicos y si tienes maqueta o referencias. |
-| `/visita` | Puedes venir a conocer el estudio el [día] a las [hora]. Estamos en [dirección]. |
+| `/visita` | Puedes venir a conocer el estudio el [día] a las [hora]. Estamos en Julio Covarrubias 10182, [comuna]. |

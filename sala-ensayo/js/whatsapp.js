@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ? new Date(`${fecha.value}T12:00`).toLocaleDateString('es-CL', { weekday: 'long', day: 'numeric', month: 'long' })
       : '(fecha)';
     const lineas = [
-      `Hola, soy ${nombre.value.trim() || '(nombre o banda)'}. Quiero agendar una hora en el estudio.`,
+      `Hola, soy ${nombre.value.trim() || '(nombre o banda)'}. Quiero agendar una hora en ${ESTUDIO.NOMBRE || 'el estudio'}.`,
       '',
       `Para: ${servicio.value}`,
       `Día: ${dia}`,
@@ -45,6 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!nombre.value.trim()) return fallo(nombre, 'Escribe tu nombre o el de tu banda.');
     if (!fecha.value) return fallo(fecha, 'Elige el día que te acomoda.');
     if (!hora.value) return fallo(hora, 'Elige la hora de inicio.');
+    if (hora.value < ESTUDIO.HORA_APERTURA) return fallo(hora, `El estudio abre a las ${ESTUDIO.HORA_APERTURA}. Elige otra hora.`);
     if (new Date(`${fecha.value}T${hora.value}`) < new Date()) return fallo(fecha, 'Ese día y hora ya pasaron. Elige otro horario.');
     window.open(enlaceWhatsApp(mensaje()), '_blank', 'noopener');
   });

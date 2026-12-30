@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---------- Fotos ----------
   const galeria = document.getElementById('galeria');
-  E.FOTOS.forEach(({ archivo, texto }) => {
+  E.FOTOS.forEach(({ archivo, texto, referencial }) => {
     const li = crear('li');
     if (archivo) {
       const boton = crear('button', 'foto');
@@ -46,7 +46,9 @@ document.addEventListener('DOMContentLoaded', () => {
       img.alt = texto;
       img.loading = 'lazy';
       boton.append(img);
-      li.append(boton, crear('p', '', texto));
+      const pie = crear('p', '', texto);
+      if (referencial) pie.append(crear('small', '', 'Imagen referencial'));
+      li.append(boton, pie);
     } else {
       li.append(crear('div', 'foto foto-vacia', 'Foto pendiente'), crear('p', '', texto));
     }
@@ -61,8 +63,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ---------- Mapa ----------
-  if (E.DIRECCION) {
-    const q = encodeURIComponent(E.DIRECCION);
+  // Sin comuna no se muestra: el buscador podría marcar otra calle con el mismo nombre
+  if (E.DIRECCION && E.COMUNA) {
+    const q = encodeURIComponent(`${E.DIRECCION}, ${E.COMUNA}, Chile`);
     const mapa = crear('iframe');
     mapa.src = `https://www.google.com/maps?q=${q}&output=embed`;
     mapa.title = `Mapa: ${E.DIRECCION}`;
@@ -78,9 +81,10 @@ document.addEventListener('DOMContentLoaded', () => {
     [!E.NOMBRE, 'nombre'],
     [!E.WHATSAPP, 'número de WhatsApp'],
     [!E.DIRECCION, 'dirección'],
+    [!E.COMUNA, 'comuna'],
     [!E.HORARIO, 'horario'],
     [E.EQUIPOS.some((e) => !e.detalle), 'equipos'],
-    [E.FOTOS.some((f) => !f.archivo) || !E.FOTO_MAURICIO, 'fotos']
+    [E.FOTOS.some((f) => !f.archivo), 'fotos']
   ].filter(([falta]) => falta).map(([, nombre]) => nombre);
   if (faltan.length) {
     const franja = document.getElementById('borrador');
